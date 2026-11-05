@@ -72,3 +72,5 @@ O funcionamento segue esta sequência:
 
 # Resumo
 A arquitetura do framework é baseada em uma Máquina de Estados, que controla as mudanças de etapa de um processo por meio de um mapa de transições e requisitos de validação. Além disso, permite executar eventos, registrar o histórico e armazenar os dados para que os processos possam ser recuperados posteriormente.
+
+[[voltar | CME Trâmites]]
