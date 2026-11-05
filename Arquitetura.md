@@ -39,36 +39,16 @@ Esses registros permitem acompanhar o caminho percorrido pelo processo e recuper
 
 # Como funciona o motor?
 O funcionamento segue esta sequência:
-
-      ESTADO ATUAL
-           |
-           v
-     AÇÃO SOLICITADA
-           |
-           v
-    CONSULTA O MAPA
-    DE TRANSIÇÕES
-           |
-           v
-    VERIFICA AS REGRAS
-           |
-       +---+---+
-       |       |
-       v       v
-   PERMITIDO  RECUSADO
-       |       |
-       v       v
-    EXECUTA   RETORNA
-    EVENTOS   MENSAGEM
-       |
-       v
-   ATUALIZA O ESTADO
-       |
-       v
-   REGISTRA O HISTÓRICO
-       |
-       v
-   SALVA AS INFORMAÇÕES
+1. Estado atual: o motor identifica em qual estado o processo se encontra.
+2. Ação solicitada: recebe a ação que o usuário deseja realizar.
+3. Consulta ao mapa de transições: verifica se existe uma transição definida para o estado atual e a ação solicitada.
+4. Verificação das regras: confere se todas as condições necessárias para a mudança foram cumpridas.
+5. Decisão:
+   Se permitido: o motor executa os eventos configurados.
+   Se recusado: o motor bloqueia a mudança e retorna uma mensagem explicando o motivo.
+6. Atualização do estado: se a mudança for permitida, o processo passa para o novo estado.
+7. Registro do histórico: registra o estado anterior, o novo estado, a data, a ação e a justificativa.
+8. Armazenamento: salva as informações no banco de dados ou em arquivo, permitindo recuperar o processo posteriormente.
 
 # Resumo
 A arquitetura do framework é baseada em uma Máquina de Estados, que controla as mudanças de etapa de um processo por meio de um mapa de transições e requisitos de validação. Além disso, permite executar eventos, registrar o histórico e armazenar os dados para que os processos possam ser recuperados posteriormente.
