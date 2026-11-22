@@ -1,7 +1,7 @@
 # Meu Primeiro Projeto: (Fluxo de pedidos Lanchonete Mesa de Bons Momentos, MBM)
 
 ### Nesta etapa você vê o CME Trâmites funcionando de verdade: um pedido de lanchonete que passa de criado a entregue em um script de 20 linhas. Ele usa o fluxo `fluxo/pedidos.json`, que já vem no projeto.
----
+
 
 
 ## O código
@@ -51,7 +51,7 @@ entregar: enviado -> entregue
 ```
 
 ### Na primeira execução o framework cria sozinho o banco SQLite (`database/cme_tramites.sqlite`), sem nenhuma configuração.
-<br>
+
 
 ## O que cada linha faz
 
@@ -67,7 +67,7 @@ entregar: enviado -> entregue
 
 ### `Registros::listar($id)`: lê do banco uma linha de histórico para cada mudança. A primeira (`criar`) não tem estado anterior, por isso aparece vazia.
 
-<br>
+
 
 ## Erros comuns
 
