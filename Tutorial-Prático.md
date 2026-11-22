@@ -1,7 +1,7 @@
 # Meu Primeiro Projeto: (Fluxo de pedidos Lanchonete Mesa de Bons Momentos, MBM)
 
 ### Nesta etapa você vê o CME Trâmites funcionando de verdade: um pedido de lanchonete que passa de criado a entregue em um script de 20 linhas. Ele usa o fluxo `fluxo/pedidos.json`, que já vem no projeto.
-
+---
 &nbsp;
 
 ## O código
