@@ -79,3 +79,5 @@ entregar: enviado -> entregue
 | `Failed to open stream` em `Estados.php` | O script não está em `examples/pedidos/` | Salve o arquivo nessa pasta, ou ajuste o caminho do `require_once` |
 | `Fluxo 'pedidos' não encontrado` | O arquivo `fluxo/pedidos.json` não existe ou tem outro nome | Confira se ele está na pasta `fluxo/`, com o nome exato |
 | `O valor do pedido está abaixo do mínimo` | O fluxo só deixa pagar pedidos de R$ 10 ou mais | Aumente o valor no `criarProcesso` |
+
+[[voltar | CME Trâmites]]
