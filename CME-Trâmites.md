@@ -3,4 +3,6 @@ Neste manual você aprenderá a utilizar um framework que  o ajudará a controla
 
 [[Visão geral]] - Saiba mais sobre o framework <br>
 [[Arquitetura]] - Como o Framework funciona por dentro <br>
-[[Instalação e Setup]] - Guia de Instalação Rápida (Quick Start)
+[[Instalação e Setup]] - Guia de Instalação Rápida (Quick Start) <br>
+[[Tutorial prático]] -  Meu Primeiro Projeto (Exemplo 'Hello World')
+[[Análise Critica]] - Vale a pena usar? (Pontos Fortes e Fracos)
